@@ -11,7 +11,6 @@
 <link rel="stylesheet" href="style.css">
 <link rel="preload" as="image" href="assets/galaxy.webp">
 <script src="main.js" defer></script>
-<script src="release.js" defer></script>
 </head>
 <body>
 <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
@@ -33,10 +32,10 @@
   <h1 id="title">Galaxias</h1>
   <p>Браузер на Chromium с игровым режимом, фильтрами AdGuard и тихим лоу-фаем. Выберите одну из 16 тем прямо в демо.</p>
   <div class="actions">
-    <a class="button fill" href="#install" id="primary"><svg><use href="#windows"/></svg><span>Версия для Windows</span></a>
+    <a class="button fill" href="https://github.com/Raiedoff/galaxias/releases/download/v0.5.0/GalaxiasSetup-0.5.0-x64.exe" id="primary"><svg><use href="#windows"/></svg><span>Скачать для Windows</span></a>
     <a class="button outline" href="demo.html"><svg><use href="#play"/></svg>Открыть демо</a>
   </div>
-  <div class="note" id="availability">Windows 10 и 11 · x64 · Альфа для тестирования</div>
+  <div class="note" id="availability">Windows 10 и 11 · x64 · 189 МБ · Альфа без подписи Windows</div>
 </section>
 </div>
 <main>
@@ -60,6 +59,14 @@
         <button aria-expanded="false" aria-controls="desc-audio" data-view="audio"><svg viewBox="0 0 24 24"><path d="M9 17V5l12-2v12M9 9l12-2"/><ellipse cx="6" cy="17" rx="3" ry="2.6"/><ellipse cx="18" cy="15" rx="3" ry="2.6"/></svg>Фоновая музыка</button>
         <div id="desc-audio" hidden><p>«Орбита» играет по кругу и становится тише, когда во вкладке появляется звук. Громкость музыки и эффектов регулируется отдельно.</p><button type="button" id="audition" aria-pressed="false">Послушать «Орбиту»</button></div>
       </div>
+      <div class="option">
+        <button aria-expanded="false" aria-controls="desc-shield" data-view="shield"><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5Z M8.5 12l2.5 2 4.5-5"/></svg>Антибаннер</button>
+        <div id="desc-shield" hidden><p>Нажмите щит в адресной строке, чтобы увидеть счётчик запросов или добавить сайт в исключения. Galaxias использует локальные фильтры AdGuard.</p></div>
+      </div>
+      <div class="option">
+        <button aria-expanded="false" aria-controls="desc-updates" data-view="updates"><svg viewBox="0 0 24 24"><path d="M4 9a8 8 0 0 1 14-3l2 3m0-6v6h-6m6 6a8 8 0 0 1-14 3l-2-3m0 6v-6h6"/></svg>Обновления</button>
+        <div id="desc-updates" hidden><p>Браузер проверяет версию и скачивает обновление в фоне. Когда вы готовы закрыть вкладки, подтвердите установку в меню «Обновления».</p></div>
+      </div>
     </div>
     <button class="screen" aria-label="Увеличить снимок окна браузера" aria-haspopup="dialog">
       <img id="shot" src="assets/home.jpg" width="1360" height="820" alt="Стартовая страница Galaxias" loading="lazy">
@@ -71,9 +78,9 @@
  <div class="wrap split">
    <div><div class="system"><svg><use href="#windows"/></svg>Windows 10 и 11 · x64</div>
    <h2>Установка Galaxias</h2>
-   <p id="status" role="status">Идёт подготовка установщика 0.5.0. В демо можно выбрать оформление, послушать музыку и настроить поиск в текущем браузере.</p>
-   <a class="button fill" id="download" href="demo.html"><svg><use href="#play"/></svg><span>Открыть демо</span></a>
-   <div id="hash" hidden></div></div>
+   <p id="status" role="status">Версия 0.5.0 для открытого тестирования. Установка в Program Files занимает около 420 МБ. В меню «Обновления» можно управлять автоматической загрузкой новых версий.</p>
+   <a class="button fill" id="download" href="https://github.com/Raiedoff/galaxias/releases/download/v0.5.0/GalaxiasSetup-0.5.0-x64.exe"><svg><use href="#windows"/></svg><span>Скачать .exe · 189 МБ</span></a>
+   <p class="detailslink"><a href="https://github.com/Raiedoff/galaxias/releases/tag/v0.5.0">Заметки к выпуску</a> · <a href="https://github.com/Raiedoff/galaxias/issues/new">Сообщить об ошибке</a></p><div id="hash">SHA-256 5a686eb936fc206effd3b88b113e716ec86f9d456d5154e3d071a6ea3cfe06fb</div></div>
    <div class="steps">
      <h3>Как установить браузер</h3>
      <ol>
@@ -81,7 +88,7 @@
        <li>Запустите <strong>GalaxiasSetup-0.5.0-x64.exe</strong>. Для установки в Program Files нужны права администратора.</li>
        <li>Откройте Galaxias из меню «Пуск». Настройка браузера по умолчанию останется прежней.</li>
      </ol>
-     <p class="warning">Альфа-версия без подписи издателя Windows. Не отключайте защиту Windows. Для банковских операций и важных аккаунтов используйте проверенный браузер.</p>
+     <p class="warning">Установщик без подписи издателя Windows. Установка и переход с 0.4.0 ещё требуют проверки на Windows. Не отключайте защиту системы. Для банковских операций и важных аккаунтов используйте проверенный браузер.</p>
    </div>
  </div>
 </section>
@@ -92,6 +99,7 @@
     <details><summary>Будет ли браузер ограничивать расход памяти?</summary><p>Порог в игровом режиме служит ориентиром для выгрузки фоновых вкладок. Память всё ещё может превышать выбранное значение. Перед переходом в игру сохраните данные в открытых формах.</p></details>
     <details><summary>Как отключить антибаннер на одном сайте?</summary><p>Нажмите щит в адресной строке, добавьте сайт в исключения и обновите страницу. Браузер использует часть правил AdGuard DNS, базового и русского фильтров. Это встроенная функция Galaxias с собственным интерфейсом. Она не убирает всю рекламу.</p></details>
     <details><summary>Как приходят обновления?</summary><p>Начиная с 0.5.0 браузер проверяет выпуски на GitHub. Новая версия загружается в фоне. Для её установки нужно подтвердить закрытие браузера и запрос Windows. Управление доступно в меню «Обновления».</p></details>
+    <details><summary>Какие данные передаются при обновлении?</summary><p>В установленной версии включены запросы к GitHub Pages и GitHub Releases. GitHub получает сетевые данные, включая IP-адрес. История и закладки остаются на устройстве. Отключить фоновые проверки можно в меню «Обновления».</p></details>
     <details><summary>Как сообщить об ошибке?</summary><p>Опишите проблему и шаги для её повторения в <a href="https://github.com/Raiedoff/galaxias/issues/new">репозитории Galaxias</a>. Укажите версию Windows. Уберите со снимков личную информацию. Ваш отчёт будет виден всем.</p></details>
     <details><summary>Как работает кнопка Tor?</summary><p>Galaxias пытается подключить обычные и приватные вкладки к сети Tor. Остальные программы сохраняют прежнее подключение. Это не системный VPN. Анонимность и доступ к сайтам при строгих сетевых ограничениях не гарантированы.</p></details>
     <details><summary>Что произойдёт с закладками при удалении?</summary><p>Профиль с историей и закладками остаётся в AppData каждого пользователя. Приложение устанавливается в Program Files. Ранее загруженные файлы также останутся на диске.</p></details>

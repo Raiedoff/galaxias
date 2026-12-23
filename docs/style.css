@@ -102,3 +102,9 @@ footer span{font-size:.9rem;color:var(--soft);margin-right:auto}
 #desc-audio #audition{display:inline-flex;font-size:1rem;letter-spacing:normal;border-radius:12px;justify-content:center;width:auto;padding:9px 17px;color:#ffd6ea;background:#ff83b71a;margin-top:14px}
 #desc-audio #audition:hover{background:#ff83b735}
 #hash{font-family:monospace;line-height:1.5;font-size:.875rem}
+
+.detailslink{font-size:.92rem;margin-top:1.2rem;line-height:1.75;color:var(--sub)}
+.detailslink a,.questions a{color:#ffafd2;text-decoration:underline;text-underline-offset:4px}
+.option{padding-block:17px}
+#hash{overflow-wrap:anywhere;user-select:all}
+@media(max-width:680px){.option{padding-block:15px}}

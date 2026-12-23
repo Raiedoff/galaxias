@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b1c">
+<meta name="description" content="Galaxias — браузер на Chromium для Windows 10 и 11. Попробуйте стартовую страницу и посмотрите, как работает игровой режим.">
+<meta name="referrer" content="no-referrer">
+<title>Galaxias — браузер для Windows</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="assets/galaxy.webp">
+<script src="main.js" defer></script>
+<script src="release.js" defer></script>
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+<symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4"/><path fill="currentColor" stroke="none" d="M10 7.8v8.4l6.4-4.2z"/></symbol>
+<symbol id="pad" viewBox="0 0 24 24"><path d="M7 5h10c2 0 3 1.5 3.5 4l1.4 7.4c.4 2.5-1.7 3.4-3.4 2.1L15 15H9l-3.5 3.5c-1.7 1.3-3.8.4-3.4-2.1L3.5 9C4 6.5 5 5 7 5Z M6 10h4 M8 8v4 M15 11h.1 M18 9h.1"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+<symbol id="sliders" viewBox="0 0 24 24"><path d="M3 6h3m5 0h10M3 18h10m5 0h3"/><circle cx="8.5" cy="6" r="2.5"/><circle cx="15.5" cy="18" r="2.5"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/></symbol>
+</svg>
+<div class="sky" id="top">
+<header class="wrap">
+  <a class="brand" href="#top"><img src="assets/icon.png" width="46" height="46" alt="">Galaxias</a>
+  <nav aria-label="Основное меню"><a href="#features">Возможности</a><a href="#install">Установка</a><a href="#questions">Вопросы</a></nav>
+  <a class="mini" href="demo.html"><svg><use href="#play"/></svg>Демо</a>
+</header>
+<section class="hero wrap" aria-labelledby="title">
+  <div class="kicker"><span>Версия 0.5.0</span><b>Альфа</b></div>
+  <h1 id="title">Galaxias</h1>
+  <p>Браузер на Chromium с игровым режимом, фильтрами AdGuard и тихим лоу-фаем. Выберите одну из 16 тем прямо в демо.</p>
+  <div class="actions">
+    <a class="button fill" href="#install" id="primary"><svg><use href="#windows"/></svg><span>Версия для Windows</span></a>
+    <a class="button outline" href="demo.html"><svg><use href="#play"/></svg>Открыть демо</a>
+  </div>
+  <div class="note" id="availability">Windows 10 и 11 · x64 · Альфа для тестирования</div>
+</section>
+</div>
+<main>
+<section class="wrap features" id="features">
+  <h2>Внутри Galaxias</h2>
+  <div class="tour">
+    <div class="choices">
+      <div class="option">
+        <button aria-expanded="true" aria-controls="desc-home" data-view="home"><svg><use href="#grid"/></svg>Стартовая страница</button>
+        <div id="desc-home"><p>Соберите до 13 ярлыков под строкой поиска. Telegram, Discord, Twitch и ВКонтакте всегда под рукой на боковой панели.</p><a href="demo.html">Попробовать без установки</a></div>
+      </div>
+      <div class="option">
+        <button aria-expanded="false" aria-controls="desc-control" data-view="control"><svg><use href="#pad"/></svg>Игровой режим</button>
+        <div id="desc-control" hidden><p>Задайте время бездействия и порог памяти. Galaxias выгрузит фоновые страницы, сохранив закреплённые вкладки, звук и активные загрузки. При возвращении страница откроется заново.</p></div>
+      </div>
+      <div class="option">
+        <button aria-expanded="false" aria-controls="desc-settings" data-view="settings"><svg><use href="#sliders"/></svg>16 тем оформления</button>
+        <div id="desc-settings" hidden><p>Выберите тёмную, полностью чёрную или светлую тему, верните классическую галактику или попробуйте «Затмение». В демо все темы доступны по кнопке «Настроить».</p></div>
+      </div>
+      <div class="option">
+        <button aria-expanded="false" aria-controls="desc-audio" data-view="audio"><svg viewBox="0 0 24 24"><path d="M9 17V5l12-2v12M9 9l12-2"/><ellipse cx="6" cy="17" rx="3" ry="2.6"/><ellipse cx="18" cy="15" rx="3" ry="2.6"/></svg>Фоновая музыка</button>
+        <div id="desc-audio" hidden><p>«Орбита» играет по кругу и становится тише, когда во вкладке появляется звук. Громкость музыки и эффектов регулируется отдельно.</p><button type="button" id="audition" aria-pressed="false">Послушать «Орбиту»</button></div>
+      </div>
+    </div>
+    <button class="screen" aria-label="Увеличить снимок окна браузера" aria-haspopup="dialog">
+      <img id="shot" src="assets/home.jpg" width="1360" height="820" alt="Стартовая страница Galaxias" loading="lazy">
+      <span><svg><use href="#expand"/></svg></span>
+    </button>
+  </div>
+</section>
+<section class="install" id="install">
+ <div class="wrap split">
+   <div><div class="system"><svg><use href="#windows"/></svg>Windows 10 и 11 · x64</div>
+   <h2>Установка Galaxias</h2>
+   <p id="status" role="status">Идёт подготовка установщика 0.5.0. В демо можно выбрать оформление, послушать музыку и настроить поиск в текущем браузере.</p>
+   <a class="button fill" id="download" href="demo.html"><svg><use href="#play"/></svg><span>Открыть демо</span></a>
+   <div id="hash" hidden></div></div>
+   <div class="steps">
+     <h3>Как установить браузер</h3>
+     <ol>
+       <li>Закройте Galaxias и сохраните копию %APPDATA%\Galaxias. Версию 0.4.0 можно обновить поверх установленной. Только версию 0.3.0 сначала удалите через параметры Windows.</li>
+       <li>Запустите <strong>GalaxiasSetup-0.5.0-x64.exe</strong>. Для установки в Program Files нужны права администратора.</li>
+       <li>Откройте Galaxias из меню «Пуск». Настройка браузера по умолчанию останется прежней.</li>
+     </ol>
+     <p class="warning">Альфа-версия без подписи издателя Windows. Не отключайте защиту Windows. Для банковских операций и важных аккаунтов используйте проверенный браузер.</p>
+   </div>
+ </div>
+</section>
+<section id="questions" class="wrap split questions">
+  <h2>Частые вопросы</h2>
+  <div>
+    <details><summary>Что можно попробовать в демо?</summary><p>Добавьте ярлык, выберите поисковик, тему или включите локальный трек «Орбита». Настройки демо хранятся локально в вашем браузере. Управление памятью и вкладками доступно в приложении для Windows.</p></details>
+    <details><summary>Будет ли браузер ограничивать расход памяти?</summary><p>Порог в игровом режиме служит ориентиром для выгрузки фоновых вкладок. Память всё ещё может превышать выбранное значение. Перед переходом в игру сохраните данные в открытых формах.</p></details>
+    <details><summary>Как отключить антибаннер на одном сайте?</summary><p>Нажмите щит в адресной строке, добавьте сайт в исключения и обновите страницу. Браузер использует часть правил AdGuard DNS, базового и русского фильтров. Это встроенная функция Galaxias с собственным интерфейсом. Она не убирает всю рекламу.</p></details>
+    <details><summary>Как приходят обновления?</summary><p>Начиная с 0.5.0 браузер проверяет выпуски на GitHub. Новая версия загружается в фоне. Для её установки нужно подтвердить закрытие браузера и запрос Windows. Управление доступно в меню «Обновления».</p></details>
+    <details><summary>Как сообщить об ошибке?</summary><p>Опишите проблему и шаги для её повторения в <a href="https://github.com/Raiedoff/galaxias/issues/new">репозитории Galaxias</a>. Укажите версию Windows. Уберите со снимков личную информацию. Ваш отчёт будет виден всем.</p></details>
+    <details><summary>Как работает кнопка Tor?</summary><p>Galaxias пытается подключить обычные и приватные вкладки к сети Tor. Остальные программы сохраняют прежнее подключение. Это не системный VPN. Анонимность и доступ к сайтам при строгих сетевых ограничениях не гарантированы.</p></details>
+    <details><summary>Что произойдёт с закладками при удалении?</summary><p>Профиль с историей и закладками остаётся в AppData каждого пользователя. Приложение устанавливается в Program Files. Ранее загруженные файлы также останутся на диске.</p></details>
+  </div>
+</section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><img src="assets/icon.png" width="38" height="38" alt="">Galaxias</a><span>0.5.0 · Альфа</span><a href="#top">Наверх</a></footer>
+<dialog aria-label="Снимок окна Galaxias"><button aria-label="Закрыть изображение">×</button><img src="assets/home.jpg" alt="Стартовая страница Galaxias"></dialog>
+</body></html>

@@ -1,0 +1,75 @@
+/* Theme colours and wallpaper. All theme values come from themes.js. */
+:root{--accent:var(--primary,#ff83b7);--surface:color-mix(in srgb,var(--chrome) 90%,white);--field:color-mix(in srgb,var(--shade) 88%,black);--main-text:var(--paper)}
+:root[data-accent=rose]{--accent:#ff83b7}
+#row{background:var(--rail)}
+#addressForm,#find input,#drawer input:not([type=range]):not([type=checkbox]),select,dialog input{background:var(--field);color:var(--paper);border-color:var(--stroke)}
+#stage{background:var(--shade)}
+nav{border-color:var(--stroke)}
+#drawer,dialog,#engines{background:var(--chrome);color:var(--paper)}
+#addressForm input,.choice,.switch,.zoom,.line svg,.entry svg,.meters strong,.counter strong,#torCard p,label:not(.switch):not(.choice):not(.range){color:var(--paper)}
+.meters>div,.counter,#torCard,.secondary{background:var(--surface)}
+#space{background:linear-gradient(rgb(4 6 18 / var(--dim)),rgb(4 6 18 / var(--dim))),var(--wall) center 51%/cover no-repeat;background-color:var(--shade)}
+:root[data-theme=galaxy] #space{background:linear-gradient(to bottom,#080c2370,transparent 34%,#05091b55 75%,#04091d75),linear-gradient(rgb(5 8 29 / var(--dim)),rgb(5 8 29 / var(--dim))),var(--wall) 50% 51%/cover no-repeat}
+:root[data-theme=black] #space{background:#000}
+:root[data-theme=neon] #space:after{content:'';position:absolute;inset:55% -50% -22%;background:repeating-linear-gradient(90deg,#9e66ef85 0 1px,transparent 2px 4%),repeating-linear-gradient(0deg,#ff71cf85 0 1px,transparent 2px 10%),linear-gradient(#331058,#0f092a);transform:perspective(320px) rotateX(61deg);transform-origin:50% 0;box-shadow:0 -2px 24px #f849bc}
+#searchForm,.glass,.tile b:not(.add){background:color-mix(in srgb,var(--chrome) 89%,transparent)}
+.glass:hover,.tile:hover b:not(.add),.secondary:hover{background:var(--surface)}
+#rail-bottom [data-panel=audio].playing{color:var(--accent);background:var(--tint)}
+:root[data-quiet=true] :is(#searchForm,.tile b,.glass){backdrop-filter:none}
+:root[data-quiet=true] #stars i{animation:none}
+:root[data-theme=day]{color-scheme:light;--paper:#23213b;--sub:#53536d;--stroke:#34365027;--surface:#e4e7f5;--field:white;--signal:#5a3f9b;--accent:#5035ae}
+:root[data-theme=day][data-accent=rose]{--accent:#a41e61}
+:root[data-theme=day][data-accent=ice]{--accent:#165a9b}
+:root[data-theme=day][data-accent=violet]{--accent:#6941ba}
+:root[data-theme=day][data-accent=mint]{--accent:#006857}
+:root[data-theme=day] :is(header,.stack button,.tab.active,#searchForm input,#engine svg:last-child,.line small,.entry small,.about small){color:var(--paper)}
+:root[data-theme=day] :is(button:hover,.entry:hover,.stack button.on){background-color:#56529214;color:var(--accent)}
+:root[data-theme=day] :is(.primary,#submit,.switch input:checked+i){background:var(--accent);color:white}
+:root[data-theme=day] .switch input:checked+i:before{background:white}
+:root[data-theme=day] input::placeholder{color:#60617b}
+:root[data-theme=day] #searchForm .divider{background:#2b245639}
+:root[data-theme=day] #rail #social button{background-color:#161735}
+:root[data-theme=day] :is(h1,#clock,.tile span){text-shadow:0 2px 6px #20153795}
+:root[data-theme=day] .tile b:not(.add){background:#181a31ee;color:#fafafa}
+:root[data-theme=day] .tile .add{color:white}
+:root[data-theme=day][data-route=on]{--signal:#067148}
+:root[data-theme=day][data-route=error]{--signal:#a1194c}
+.themes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 8px}
+.theme{display:flex;flex-direction:column;gap:5px;font-size:12px;min-width:0;padding:3px;border-radius:10px}
+.theme-view{width:100%;height:48px;display:block;border-radius:8px;background:var(--sample) center 44%/cover no-repeat;border:1px solid var(--stroke);position:relative;overflow:hidden}
+.theme-view:before{content:'';position:absolute;top:0;left:0;right:0;height:8px;background:var(--sample-top)}
+.theme-view:after{content:'';position:absolute;top:2px;left:4px;width:30%;height:4px;border-radius:2px;background:var(--sample-accent)}
+.theme-view svg{position:absolute;right:4px;bottom:4px;width:17px;height:17px;padding:2px;border-radius:50%;color:#151126;background:var(--sample-accent);stroke-width:3}
+.theme[aria-pressed=true] .theme-view{outline:2px solid var(--accent);outline-offset:2px}
+.theme[aria-pressed=true]{color:var(--accent)}
+.swatch.auto{background:var(--primary)}
+.swatches{margin:10px 0 0}
+#panel .range{margin:13px 0}
+.sound-card{border-radius:16px;overflow:hidden;padding:18px;background:linear-gradient(145deg,#0e132983,#150b2ab8),url(assets/galaxy.webp) 50% 41%/cover;color:white;border:1px solid var(--stroke)}
+.song{display:flex;gap:13px;align-items:center}
+.song b{display:block;font-size:20px}
+.song small{font-size:12px;color:#f4e8ff}
+.disc{border-radius:50%;width:54px;height:54px;flex:none;display:grid;place-items:center;background:radial-gradient(circle,#050615 0 5%,#ff8dba 6% 25%,transparent 26%),repeating-radial-gradient(circle,#131421 0 1px,#303448 2px,#101120 3px);border:1px solid #fff4}
+.sound-card button{margin-top:20px;width:100%;background:#fff1f6;color:#16152a;gap:9px}
+.sound-card button:hover{background:#fad7e9;color:#16152a}
+.sound-card button svg{width:17px;height:17px}
+.radio{padding:11px;border:1px solid var(--stroke);background:var(--surface);text-align:left}
+.radio svg{color:#ff566e}
+.radio b{display:block;margin-bottom:3px}
+.radio small{color:var(--sub)}
+#panel .hint{font-size:13px}
+#webtunnel{border-top:1px solid var(--stroke);margin-top:16px;padding:14px 0}
+#webtunnel summary{font-size:14px;font-weight:700;cursor:pointer}
+#webtunnel input{margin:12px 0 0}
+#webtunnel .actions{margin-top:10px}
+@media(max-height:660px){#rail #logo{margin-bottom:8px}#rail .stack,#rail #social{gap:1px}#rail .stack button{height:33px}#rail .separate{margin:7px 0}}
+:root[data-theme=day] #rail #social .telegram{color:#62cbff}
+:root[data-theme=day] #rail #social .discord{color:#999dff}
+:root[data-theme=day] #rail #social .twitch{color:#b690ff}
+:root[data-theme=day] #rail #social .vk{color:#7cb3ff}
+:root[data-theme=day] #searchForm input::placeholder{color:#65647d}
+:root[data-theme=day] .sound-card button:hover{color:#181828;background:#ffd9e5}
+:root[data-theme=day] #toast{color:#fff}
+:root[data-theme=day] .tile b.twitch{color:#aa73ff}
+:root[data-theme=day] .tile b.discord{color:#818dff}
+:root[data-theme=day] .tile b.spotify{color:#34df7c}

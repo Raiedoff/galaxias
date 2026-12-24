@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#070b1c">
-<meta name="description" content="Galaxias — браузер на Chromium для Windows 10 и 11. Попробуйте стартовую страницу и посмотрите, как работает игровой режим.">
+<meta name="description" content="Galaxias для Windows 10 и 11. Выберите тему, добавьте виджеты и задавайте вопросы ИИ прямо с новой вкладки. Посмотрите демо или скачайте браузер.">
 <meta name="referrer" content="no-referrer">
 <title>Galaxias — браузер для Windows</title>
 <link rel="icon" href="assets/icon.png">
@@ -23,29 +23,41 @@
 </svg>
 <div class="sky" id="top">
 <header class="wrap">
-  <a class="brand" href="#top"><img src="assets/icon.png" width="46" height="46" alt="">Galaxias</a>
+  <a class="brand" href="#top"><img src="assets/icon.png" width="46" height="46" alt=""><span>Galaxias</span></a>
   <nav aria-label="Основное меню"><a href="#features">Возможности</a><a href="#install">Установка</a><a href="#questions">Вопросы</a></nav>
   <a class="mini" href="demo.html"><svg><use href="#play"/></svg>Демо</a>
 </header>
 <section class="hero wrap" aria-labelledby="title">
-  <div class="kicker"><span>Версия 0.6.1</span><b>Альфа</b></div>
+  <div class="kicker"><span>Версия 0.7.4</span><b>Альфа</b></div>
   <h1 id="title">Galaxias</h1>
-  <p>Браузер на Chromium с игровым режимом и фильтрами AdGuard. Добавляйте расширения из Chrome Web Store и управляйте подключением к Tor.</p>
+  <p>Браузер на Chromium для игр и работы. Соберите свою стартовую страницу, задавайте вопросы ИИ и управляйте расходом памяти.</p>
   <div class="actions">
-    <a class="button fill" href="https://github.com/Raiedoff/galaxias/releases/download/v0.6.1/GalaxiasSetup-0.6.1-x64.exe" id="primary"><svg><use href="#windows"/></svg><span>Скачать для Windows</span></a>
+    <a class="button fill" href="https://github.com/Raiedoff/galaxias/releases/download/v0.7.4/GalaxiasFull-0.7.4-x64.exe" id="primary"><svg><use href="#windows"/></svg><span>Скачать для Windows</span></a>
     <a class="button outline" href="demo.html"><svg><use href="#play"/></svg>Открыть демо</a>
   </div>
-  <div class="note" id="availability">Windows 10 и 11 · x64 · 189 МБ · Альфа без подписи Windows</div>
+  <div class="note" id="availability">Windows 10 и 11 · x64 · 190 МБ · Альфа без подписи Windows</div>
+  <div class="hero-demo">
+    <div class="preview"><img src="assets/home.jpg" width="1360" height="820" fetchpriority="high" alt="Galaxias с поиском, избранными сайтами и тремя виджетами"></div>
+    <div class="looks" role="group" aria-label="Оформление на снимке">
+      <button data-look="home" aria-pressed="true">Галактика</button>
+      <button data-look="plain" aria-pressed="false">Тёмная</button>
+      <button data-look="custom" aria-pressed="false">Своя тема</button>
+    </div>
+  </div>
 </section>
 </div>
 <main>
 <section class="wrap features" id="features">
-  <h2>Внутри Galaxias</h2>
+  <h2>Внутри <span class="gradient">Galaxias</span></h2>
   <div class="tour">
     <div class="choices">
       <div class="option">
         <button aria-expanded="true" aria-controls="desc-home" data-view="home"><svg><use href="#grid"/></svg>Стартовая страница</button>
-        <div id="desc-home"><p>Соберите до 13 ярлыков под строкой поиска. Telegram, Discord, Twitch и ВКонтакте всегда под рукой на боковой панели.</p><a href="demo.html">Попробовать без установки</a></div>
+        <div id="desc-home"><p>Выберите поисковик или нажмите «Спросить ИИ», чтобы отправить вопрос в ChatGPT или Perplexity. Ниже можно разместить до 13 ярлыков и четыре виджета.</p></div>
+      </div>
+      <div class="option">
+        <button aria-expanded="false" aria-controls="desc-widgets" data-view="widgets"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><path d="M14 6.5h7M17.5 3v7"/></svg>Виджеты</button>
+        <div id="desc-widgets" hidden><p>Добавьте таймер фокуса, заметку, задачи и календарь. Выберите длительность таймера и порядок виджетов. Данные остаются в вашем профиле.</p></div>
       </div>
       <div class="option">
         <button aria-expanded="false" aria-controls="desc-control" data-view="control"><svg><use href="#pad"/></svg>Игровой режим</button>
@@ -56,8 +68,8 @@
         <div id="desc-extensions" hidden><p>Откройте страницу расширения в Chrome Web Store и нажмите Ctrl+Shift+E. После проверки пакета можно сохранить файл или установить совместимое расширение. Для AdGuard доступен импорт доменных правил.</p></div>
       </div>
       <div class="option">
-        <button aria-expanded="false" aria-controls="desc-settings" data-view="settings"><svg><use href="#sliders"/></svg>16 тем оформления</button>
-        <div id="desc-settings" hidden><p>Выберите тёмную, полностью чёрную или светлую тему, верните классическую галактику или попробуйте «Затмение». В демо все темы доступны по кнопке «Настроить».</p></div>
+        <button aria-expanded="false" aria-controls="desc-settings" data-view="personal"><svg><use href="#sliders"/></svg>Темы и обои</button>
+        <div id="desc-settings" hidden><p>Начните с одной из 16 тем. Чтобы создать свою, откройте «Настроить» → «Своя тема». Выберите фон, сияние и цвет логотипа, добавьте обои и сохраните палитру в JSON.</p></div>
       </div>
       <div class="option">
         <button aria-expanded="false" aria-controls="desc-audio" data-view="audio"><svg viewBox="0 0 24 24"><path d="M9 17V5l12-2v12M9 9l12-2"/><ellipse cx="6" cy="17" rx="3" ry="2.6"/><ellipse cx="18" cy="15" rx="3" ry="2.6"/></svg>Фоновая музыка</button>
@@ -69,7 +81,7 @@
       </div>
       <div class="option">
         <button aria-expanded="false" aria-controls="desc-updates" data-view="updates"><svg viewBox="0 0 24 24"><path d="M4 9a8 8 0 0 1 14-3l2 3m0-6v6h-6m6 6a8 8 0 0 1-14 3l-2-3m0 6v-6h6"/></svg>Обновления</button>
-        <div id="desc-updates" hidden><p>Браузер проверяет версию и скачивает обновление в фоне. Когда вы готовы закрыть вкладки, подтвердите установку в меню «Обновления».</p></div>
+        <div id="desc-updates" hidden><p>Для перехода с 0.6.1 достаточно скачать 4,47 МБ. Galaxias проверит файлы, заменит изменившиеся и откроется снова. Профиль и ярлыки сохранятся.</p></div>
       </div>
     </div>
     <button class="screen" aria-label="Увеличить снимок окна браузера" aria-haspopup="dialog">
@@ -82,14 +94,14 @@
  <div class="wrap split">
    <div><div class="system"><svg><use href="#windows"/></svg>Windows 10 и 11 · x64</div>
    <h2>Установка Galaxias</h2>
-   <p id="status" role="status">Версия 0.6.1 для открытого тестирования. Установка в Program Files занимает около 420 МБ. Если у вас уже есть 0.5.0 или 0.6.0, откройте «Меню» → «Обновления» → «Проверить обновления».</p>
-   <a class="button fill" id="download" href="https://github.com/Raiedoff/galaxias/releases/download/v0.6.1/GalaxiasSetup-0.6.1-x64.exe"><svg><use href="#windows"/></svg><span>Скачать .exe · 189 МБ</span></a>
-   <p class="detailslink"><a href="https://github.com/Raiedoff/galaxias/releases/tag/v0.6.1">Заметки к выпуску</a> · <a href="https://github.com/Raiedoff/galaxias/issues/new">Сообщить об ошибке</a></p><div id="hash">SHA-256 d51b7bc5a34af2fc369ddfd26ea8ca3cdb434db069382a0723ce90ba883ba948</div></div>
+   <p id="status" role="status">Для первой установки скачайте полную сборку. Если у вас 0.5.0, 0.6.0 или 0.6.1, откройте «Меню» → «Обновления» в браузере. Пакет изменений весит 4,47 МБ.</p>
+   <a class="button fill" id="download" href="https://github.com/Raiedoff/galaxias/releases/download/v0.7.4/GalaxiasFull-0.7.4-x64.exe"><svg><use href="#windows"/></svg><span>Скачать .exe · 190 МБ</span></a>
+   <p class="detailslink"><a href="https://github.com/Raiedoff/galaxias/releases/tag/v0.7.4">Заметки к выпуску</a> · <a href="https://github.com/Raiedoff/galaxias/issues/new">Сообщить об ошибке</a></p><div id="hash">SHA-256 3af3479ba3941fa59e0fde1fafff153d80ff95508915967e5dc71a06713995e7</div></div>
    <div class="steps">
      <h3>Как установить браузер</h3>
      <ol>
-       <li>Сохраните нужные страницы в закладках, закройте Galaxias и сделайте копию %APPDATA%\Galaxias. Версии 0.4.0, 0.5.0 и 0.6.0 можно обновить поверх установленной. Только версию 0.3.0 сначала удалите через параметры Windows.</li>
-       <li>Запустите <strong>GalaxiasSetup-0.6.1-x64.exe</strong>. Для установки в Program Files нужны права администратора.</li>
+       <li>Сохраните нужные страницы в закладках, закройте Galaxias и сделайте копию %APPDATA%\Galaxias. Версии 0.4.0, 0.5.0, 0.6.0 и 0.6.1 можно обновить поверх установленной. Только версию 0.3.0 сначала удалите через параметры Windows.</li>
+       <li>Запустите <strong>GalaxiasFull-0.7.4-x64.exe</strong>. Для установки в Program Files нужны права администратора.</li>
        <li>Откройте Galaxias из меню «Пуск». Настройка браузера по умолчанию останется прежней.</li>
      </ol>
      <p class="warning">Установщик без подписи издателя Windows. Обновление на Windows проходит тестирование. Не отключайте защиту системы. Для банковских операций и важных аккаунтов используйте проверенный браузер.</p>
@@ -99,19 +111,22 @@
 <section id="questions" class="wrap split questions">
   <h2>Частые вопросы</h2>
   <div>
+    <details><summary>Чем отличаются Full и Setup?</summary><p>Full устанавливает браузер на новый компьютер или восстанавливает повреждённую установку. Setup — небольшой пакет для обновления версий 0.5.0, 0.6.0 и 0.6.1. Старые версии узнают его по этому имени. Подтвердите запрос Windows на изменение файлов в Program Files.</p></details>
+    <details><summary>Как проверяются файлы?</summary><p>Браузер передаёт веб-загрузки установленному антивирусу через интерфейс Windows AMSI. Если проверка не удалась, файл не сохраняется. Большие файлы сканируются частями. Угрозы можно пропустить, особенно в архивах. Не отключайте системную защиту.</p></details>
+    <details><summary>Что видит ИИ?</summary><p>Когда вы нажимаете «Спросить ИИ», вопрос попадает в адрес страницы ChatGPT или Perplexity. Он может сохраниться в истории. Содержимое других вкладок и история браузера к вопросу не добавляются.</p></details>
     <details><summary>Что можно попробовать в демо?</summary><p>Добавьте ярлык, выберите поисковик, тему или включите локальный трек «Орбита». Настройки демо хранятся локально в вашем браузере. Управление памятью и вкладками доступно в приложении для Windows.</p></details>
     <details><summary>Какие вкладки вернутся при запуске?</summary><p>Начиная с 0.6.0 Galaxias сохраняет в профиле адреса обычных вкладок, их порядок, закрепление, выбор и отключение звука. Введённые данные форм и приватные вкладки не восстанавливаются. Отключить функцию и удалить файл сеанса можно в разделе «Настройки» → «При запуске». Перед выходом из 0.5.0 сохраните нужные страницы в закладки.</p></details>
     <details><summary>Можно ли установить расширения из Chrome Web Store?</summary><p>Да, если расширение совместимо с Galaxias. Нажмите Ctrl+Shift+E, вставьте ссылку на расширение и выберите «Скачать». Браузер проверит подписи и ID пакета. Прочитайте разрешения перед установкой. Некоторые функции Chrome недоступны. Для AdGuard можно сохранить официальный файл .crx или импортировать поддерживаемые доменные правила в антибаннер Galaxias. Полный интерфейс AdGuard не поддерживается.</p></details>
     <details><summary>Будет ли браузер ограничивать расход памяти?</summary><p>Порог в игровом режиме служит ориентиром для выгрузки фоновых вкладок. Память всё ещё может превышать выбранное значение. Перед переходом в игру сохраните данные в открытых формах.</p></details>
     <details><summary>Как отключить антибаннер на одном сайте?</summary><p>Нажмите щит в адресной строке, добавьте сайт в исключения и обновите страницу. Браузер использует часть правил AdGuard DNS, базового и русского фильтров. Это встроенная функция Galaxias с собственным интерфейсом. Она не убирает всю рекламу.</p></details>
-    <details><summary>Как приходят обновления?</summary><p>Начиная с 0.5.0 браузер проверяет выпуски на GitHub. Новая версия загружается в фоне. Для её установки нужно подтвердить закрытие браузера и запрос Windows. Управление доступно в меню «Обновления».</p></details>
-    <details><summary>Какие данные передаются при обновлении?</summary><p>В установленной версии включены запросы к GitHub Pages и GitHub Releases. GitHub получает сетевые данные, включая IP-адрес. История и закладки остаются на устройстве. Отключить фоновые проверки можно в меню «Обновления».</p></details>
+    <details><summary>Как приходят обновления?</summary><p>Начиная с 0.5.0 браузер проверяет выпуски на GitHub. Новая версия загружается в фоне. Для её установки нужно подтвердить закрытие браузера и запрос Windows. Управление доступно в меню «Обновления». В режиме Tor проверка обновлений приостановлена.</p></details>
+    <details><summary>Какие данные передаются при обновлении?</summary><p>В установленной версии включены запросы к GitHub Pages и GitHub Releases. GitHub получает сетевые данные, включая IP-адрес. История и закладки остаются на устройстве. Отключить фоновые проверки можно в меню «Обновления». В режиме Tor проверка обновлений приостановлена.</p></details>
     <details><summary>Как сообщить об ошибке?</summary><p>Опишите проблему и шаги для её повторения в <a href="https://github.com/Raiedoff/galaxias/issues/new">репозитории Galaxias</a>. Укажите версию Windows. Уберите со снимков личную информацию. Ваш отчёт будет виден всем.</p></details>
-    <details><summary>Как работает кнопка Tor?</summary><p>Galaxias пытается подключить обычные и приватные вкладки к сети Tor. Если первый мост за 6 секунд не построит цепочку, начнётся параллельная попытка через второй. В панели «Подключение» можно сменить маршрут и настроить экономию трафика для YouTube. Остальные программы сохраняют прежнее подключение. Это не системный VPN. Анонимность и доступ к сайтам при строгих сетевых ограничениях не гарантированы.</p></details>
+    <details><summary>Что изменилось в режиме Tor?</summary><p>Если за две секунды нет проверенного выхода, Galaxias пробует ещё один мост. При ручной смене маршрута прежнее соединение работает до проверки нового. Разрешение видео выбираете вы или плеер. Скорость и доступность сайтов зависят от сети. Режим охватывает вкладки Galaxias и не гарантирует анонимность.</p></details>
     <details><summary>Что произойдёт с закладками при удалении?</summary><p>Профиль с историей и закладками остаётся в AppData каждого пользователя. Приложение устанавливается в Program Files. Ранее загруженные файлы также останутся на диске.</p></details>
   </div>
 </section>
 </main>
-<footer class="wrap"><a class="brand" href="#top"><img src="assets/icon.png" width="38" height="38" alt="">Galaxias</a><span>0.6.1 · Developed by Raiedoff · <a href="https://github.com/Raiedoff/galaxias/blob/main/NOTICE.md">© Raiedoff</a></span><a href="#top">Наверх</a></footer>
+<footer class="wrap"><a class="brand" href="#top"><img src="assets/icon.png" width="38" height="38" alt=""><span>Galaxias</span></a><span>0.7.4 · Developed by Raiedoff · <a href="https://github.com/Raiedoff/galaxias/blob/main/NOTICE.md">© Raiedoff</a></span><a href="#top">Наверх</a></footer>
 <dialog aria-label="Снимок окна Galaxias"><button aria-label="Закрыть изображение">×</button><img src="assets/home.jpg" alt="Стартовая страница Galaxias"></dialog>
 </body></html>

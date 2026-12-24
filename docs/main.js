@@ -40,3 +40,12 @@ audition.addEventListener('click',async()=>{
 choices.forEach(btn=>btn.addEventListener('click',()=>{
   if(btn.dataset.view!=='audio'){orbit?.pause();updateButton()}
 }))
+
+const looks = document.querySelectorAll('[data-look]')
+const heroImage = document.querySelector('.preview img')
+const lookLabels = {home:'Галактика с виджетами фокуса, заметки и календаря',plain:'Тёмная тема с ярлыками',custom:'Пользовательская тема с фиолетовым сиянием'}
+looks.forEach(btn=>btn.addEventListener('click',()=>{
+  for(const item of looks)item.setAttribute('aria-pressed',String(item===btn))
+  heroImage.src='assets/'+btn.dataset.look+'.jpg'
+  heroImage.alt=lookLabels[btn.dataset.look]
+}))

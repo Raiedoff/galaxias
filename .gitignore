@@ -1,0 +1,23 @@
+# Only publish the landing page and project notices. Keep browser sources elsewhere.
+*
+!/.gitignore
+!/README.md
+!/NOTICE.md
+!/SECURITY.md
+!/docs/
+!/docs/.nojekyll
+!/docs/index.html
+!/docs/demo.html
+!/docs/style.css
+!/docs/main.js
+!/docs/themes.css
+!/docs/themes.js
+!/docs/windows.json
+!/docs/assets/
+!/docs/assets/*.jpg
+!/docs/assets/*.png
+!/docs/assets/*.webp
+!/docs/assets/*.woff2
+!/docs/assets/*.ogg
+!/docs/assets/*-LICENSE.txt
+!/docs/assets/*-LICENSE.md

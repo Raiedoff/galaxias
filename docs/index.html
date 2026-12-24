@@ -28,11 +28,11 @@
   <a class="mini" href="demo.html"><svg><use href="#play"/></svg>Демо</a>
 </header>
 <section class="hero wrap" aria-labelledby="title">
-  <div class="kicker"><span>Версия 0.5.0</span><b>Альфа</b></div>
+  <div class="kicker"><span>Версия 0.6.0</span><b>Альфа</b></div>
   <h1 id="title">Galaxias</h1>
-  <p>Браузер на Chromium с игровым режимом, фильтрами AdGuard и тихим лоу-фаем. Выберите одну из 16 тем прямо в демо.</p>
+  <p>Браузер на Chromium с игровым режимом, расширениями и фильтрами AdGuard. Продолжайте с той вкладки, на которой остановились.</p>
   <div class="actions">
-    <a class="button fill" href="https://github.com/Raiedoff/galaxias/releases/download/v0.5.0/GalaxiasSetup-0.5.0-x64.exe" id="primary"><svg><use href="#windows"/></svg><span>Скачать для Windows</span></a>
+    <a class="button fill" href="https://github.com/Raiedoff/galaxias/releases/download/v0.6.0/GalaxiasSetup-0.6.0-x64.exe" id="primary"><svg><use href="#windows"/></svg><span>Скачать для Windows</span></a>
     <a class="button outline" href="demo.html"><svg><use href="#play"/></svg>Открыть демо</a>
   </div>
   <div class="note" id="availability">Windows 10 и 11 · x64 · 189 МБ · Альфа без подписи Windows</div>
@@ -49,7 +49,11 @@
       </div>
       <div class="option">
         <button aria-expanded="false" aria-controls="desc-control" data-view="control"><svg><use href="#pad"/></svg>Игровой режим</button>
-        <div id="desc-control" hidden><p>Задайте время бездействия и порог памяти. Galaxias выгрузит фоновые страницы, сохранив закреплённые вкладки, звук и активные загрузки. При возвращении страница откроется заново.</p></div>
+        <div id="desc-control" hidden><p>Задайте время бездействия и порог памяти. Galaxias выгрузит фоновые страницы, сохранив закреплённые вкладки, звук и активные загрузки. При перезапуске загружается только выбранная страница. Остальные откроются при переключении.</p></div>
+      </div>
+      <div class="option">
+        <button aria-expanded="false" aria-controls="desc-extensions" data-view="extensions"><svg viewBox="0 0 24 24"><path d="M3 5.5A1.5 1.5 0 0 1 4.5 4H9a3 3 0 1 1 6 0h4a1 1 0 0 1 1 1v4a3 3 0 1 1 0 6v4a1 1 0 0 1-1 1h-4a3 3 0 1 0-6 0H4a1 1 0 0 1-1-1Z"/></svg>Расширения</button>
+        <div id="desc-extensions" hidden><p>Нажмите Ctrl+Shift+E и попробуйте «Фокус чтения». Добавляйте совместимые расширения из папки, проверяйте разрешения и отключайте их в один клик.</p></div>
       </div>
       <div class="option">
         <button aria-expanded="false" aria-controls="desc-settings" data-view="settings"><svg><use href="#sliders"/></svg>16 тем оформления</button>
@@ -78,17 +82,17 @@
  <div class="wrap split">
    <div><div class="system"><svg><use href="#windows"/></svg>Windows 10 и 11 · x64</div>
    <h2>Установка Galaxias</h2>
-   <p id="status" role="status">Версия 0.5.0 для открытого тестирования. Установка в Program Files занимает около 420 МБ. В меню «Обновления» можно управлять автоматической загрузкой новых версий.</p>
-   <a class="button fill" id="download" href="https://github.com/Raiedoff/galaxias/releases/download/v0.5.0/GalaxiasSetup-0.5.0-x64.exe"><svg><use href="#windows"/></svg><span>Скачать .exe · 189 МБ</span></a>
-   <p class="detailslink"><a href="https://github.com/Raiedoff/galaxias/releases/tag/v0.5.0">Заметки к выпуску</a> · <a href="https://github.com/Raiedoff/galaxias/issues/new">Сообщить об ошибке</a></p><div id="hash">SHA-256 5a686eb936fc206effd3b88b113e716ec86f9d456d5154e3d071a6ea3cfe06fb</div></div>
+   <p id="status" role="status">Версия 0.6.0 для открытого тестирования. Установка в Program Files занимает около 420 МБ. Если у вас уже есть 0.5.0, откройте «Меню» → «Обновления» → «Проверить обновления».</p>
+   <a class="button fill" id="download" href="https://github.com/Raiedoff/galaxias/releases/download/v0.6.0/GalaxiasSetup-0.6.0-x64.exe"><svg><use href="#windows"/></svg><span>Скачать .exe · 189 МБ</span></a>
+   <p class="detailslink"><a href="https://github.com/Raiedoff/galaxias/releases/tag/v0.6.0">Заметки к выпуску</a> · <a href="https://github.com/Raiedoff/galaxias/issues/new">Сообщить об ошибке</a></p><div id="hash">SHA-256 d51b7bc5a34af2fc369ddfd26ea8ca3cdb434db069382a0723ce90ba883ba948</div></div>
    <div class="steps">
      <h3>Как установить браузер</h3>
      <ol>
-       <li>Закройте Galaxias и сохраните копию %APPDATA%\Galaxias. Версию 0.4.0 можно обновить поверх установленной. Только версию 0.3.0 сначала удалите через параметры Windows.</li>
-       <li>Запустите <strong>GalaxiasSetup-0.5.0-x64.exe</strong>. Для установки в Program Files нужны права администратора.</li>
+       <li>Сохраните нужные страницы в закладках, закройте Galaxias и сделайте копию %APPDATA%\Galaxias. Версии 0.4.0 и 0.5.0 можно обновить поверх установленной. Только версию 0.3.0 сначала удалите через параметры Windows.</li>
+       <li>Запустите <strong>GalaxiasSetup-0.6.0-x64.exe</strong>. Для установки в Program Files нужны права администратора.</li>
        <li>Откройте Galaxias из меню «Пуск». Настройка браузера по умолчанию останется прежней.</li>
      </ol>
-     <p class="warning">Установщик без подписи издателя Windows. Установка и переход с 0.4.0 ещё требуют проверки на Windows. Не отключайте защиту системы. Для банковских операций и важных аккаунтов используйте проверенный браузер.</p>
+     <p class="warning">Установщик без подписи издателя Windows. Обновление с 0.5.0 на Windows проходит тестирование. Не отключайте защиту системы. Для банковских операций и важных аккаунтов используйте проверенный браузер.</p>
    </div>
  </div>
 </section>
@@ -96,6 +100,8 @@
   <h2>Частые вопросы</h2>
   <div>
     <details><summary>Что можно попробовать в демо?</summary><p>Добавьте ярлык, выберите поисковик, тему или включите локальный трек «Орбита». Настройки демо хранятся локально в вашем браузере. Управление памятью и вкладками доступно в приложении для Windows.</p></details>
+    <details><summary>Какие вкладки вернутся при запуске?</summary><p>Начиная с 0.6.0 Galaxias сохраняет в профиле адреса обычных вкладок, их порядок, закрепление, выбор и отключение звука. Введённые данные форм и приватные вкладки не восстанавливаются. Отключить функцию и удалить файл сеанса можно в разделе «Настройки» → «При запуске». Перед выходом из 0.5.0 сохраните нужные страницы в закладки.</p></details>
+    <details><summary>Можно ли установить расширения из Chrome Web Store?</summary><p>Прямой установки из магазина нет. В разделе «Расширения» выберите папку с manifest.json. Поддерживается часть расширений Manifest V3. Добавляйте только проверенные дополнения. Они могут читать содержимое сайтов в обычных вкладках. При изменении файлов потребуется повторное добавление.</p></details>
     <details><summary>Будет ли браузер ограничивать расход памяти?</summary><p>Порог в игровом режиме служит ориентиром для выгрузки фоновых вкладок. Память всё ещё может превышать выбранное значение. Перед переходом в игру сохраните данные в открытых формах.</p></details>
     <details><summary>Как отключить антибаннер на одном сайте?</summary><p>Нажмите щит в адресной строке, добавьте сайт в исключения и обновите страницу. Браузер использует часть правил AdGuard DNS, базового и русского фильтров. Это встроенная функция Galaxias с собственным интерфейсом. Она не убирает всю рекламу.</p></details>
     <details><summary>Как приходят обновления?</summary><p>Начиная с 0.5.0 браузер проверяет выпуски на GitHub. Новая версия загружается в фоне. Для её установки нужно подтвердить закрытие браузера и запрос Windows. Управление доступно в меню «Обновления».</p></details>
@@ -106,6 +112,6 @@
   </div>
 </section>
 </main>
-<footer class="wrap"><a class="brand" href="#top"><img src="assets/icon.png" width="38" height="38" alt="">Galaxias</a><span>0.5.0 · Альфа</span><a href="#top">Наверх</a></footer>
+<footer class="wrap"><a class="brand" href="#top"><img src="assets/icon.png" width="38" height="38" alt="">Galaxias</a><span>0.6.0 · Альфа · <a href="https://github.com/Raiedoff/galaxias/blob/main/NOTICE.md">© Raiedoff</a></span><a href="#top">Наверх</a></footer>
 <dialog aria-label="Снимок окна Galaxias"><button aria-label="Закрыть изображение">×</button><img src="assets/home.jpg" alt="Стартовая страница Galaxias"></dialog>
 </body></html>

@@ -241,8 +241,6 @@ dialog .actions{margin-top:23px}
 @media(max-width:530px){#bottom{left:10px;right:10px;flex-wrap:nowrap}#bottom .glass{font-size:12px;padding-inline:10px;flex-shrink:1}#bottom #demoMusic{min-width:0}#bottom #customize span{display:none}}
 @font-face{font-family:Outfit;font-weight:100 900;src:url(assets/outfit.woff2)}
 .brand h1{font-family:Outfit,Manrope,sans-serif;font-weight:660;letter-spacing:-.046em;background:linear-gradient(105deg,#f5faff 5%,#b4d8ff 28%,#c8bcff 53%,#ffb1d6 87%,#ffe3d3);background-clip:text;color:transparent;text-shadow:none!important}
-#demoAsk{height:36px;border-radius:11px;padding:0 11px;margin-right:8px;color:var(--accent);background:var(--tint);font-size:13px;font-weight:700}
-@media(max-width:660px){#demoAsk span{display:none}#demoAsk{padding:0 7px;margin-right:5px}}
 </style></head><body><div id="body">
       <main id="stage">
         <section id="start">
@@ -256,7 +254,6 @@ dialog .actions{margin-top:23px}
               <button type="button" title="Выбрать поисковую систему" id="engine" data-do="chooseEngine"></button>
               <span class="divider"></span>
               <input id="search" aria-label="Поиск в интернете" type="text" placeholder="Поиск в интернете или адрес сайта" spellcheck="false" autocomplete="off" maxlength="8192">
-              <button type="button" id="demoAsk" title="Открыть вопрос в ChatGPT" aria-label="Спросить ChatGPT">✦<span>Спросить ИИ</span></button>
               <button id="submit" data-icon="search" title="Перейти" type="submit"></button>
               <div id="engines" hidden></div>
             </form>
@@ -548,11 +545,6 @@ document.addEventListener('click',e=>{
   if(!e.target.closest('#engine,#engines'))$('#engines').hidden=true
   if(!b)return
   const d=b.dataset
-  if(b.id==='demoAsk'){
-    const q=$('#search').value.trim()
-    if(q&&q.length<=4000)location.assign('https://chatgpt.com/?q='+encodeURIComponent(q))
-    else{$('#search').focus();$('#search').setCustomValidity('Введите вопрос до 4 000 символов');$('#search').reportValidity()}
-  }
   if(d.panel==='settings')$('#drawer').hidden=!$('#drawer').hidden
   if(d.do==='dismiss')$('#drawer').hidden=true
   if(d.do==='chooseEngine')$('#engines').hidden=!$('#engines').hidden

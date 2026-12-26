@@ -1,13 +1,14 @@
 {
   "platform": "win32-x64",
-  "version": "0.7.5",
-  "size": 7885312,
-  "sha256": "836e00826c31be3aeba7947d71d30ed97a85a306b29fb00d1b9ce97a71aa9de4",
+  "version": "0.7.6",
+  "size": 30101584,
+  "sha256": "5dca8ea791df0df4aff3cff28345a7e2e1767c45977b6d74c25b811e52c62574",
   "kind": "delta",
   "from": [
     "0.5.0",
     "0.6.0",
     "0.6.1",
-    "0.7.4"
+    "0.7.4",
+    "0.7.5"
   ]
 }

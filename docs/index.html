@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#070b1c">
-<meta name="description" content="Galaxias для Windows 10 и 11. Выберите тему, добавьте виджеты и задавайте вопросы ИИ прямо с новой вкладки. Посмотрите демо или скачайте браузер.">
+<meta name="description" content="Galaxias для Windows 10 и 11. Локальные подсказки в поиске, чат Galaxias AI с историей, Connect, игровые настройки и темы.">
 <meta name="referrer" content="no-referrer">
 <title>Galaxias — браузер для Windows</title>
 <link rel="icon" href="assets/icon.png">
@@ -28,14 +28,14 @@
   <a class="mini" href="demo.html"><svg><use href="#play"/></svg>Демо</a>
 </header>
 <section class="hero wrap" aria-labelledby="title">
-  <div class="kicker"><span>Версия 0.8.3</span><b>Альфа</b></div>
+  <div class="kicker"><span>Версия 0.8.4</span><b>Альфа</b></div>
   <h1 id="title">Galaxias</h1>
-  <p>Браузер на Chromium для игр и видео. Включайте Galaxias Connect в нужных вкладках, управляйте памятью и задавайте вопросы локальному ИИ.</p>
+  <p>Браузер на Chromium для игр и видео. Находите вкладки по первым буквам, общайтесь с Galaxias AI и включайте Connect там, где он нужен.</p>
   <div class="actions">
-    <a class="button fill" href="https://github.com/Raiedoff/galaxias/releases/download/v0.8.3/GalaxiasFull-0.8.3-x64.exe" id="primary"><svg><use href="#windows"/></svg><span>Скачать для Windows</span></a>
+    <a class="button fill" href="https://github.com/Raiedoff/galaxias/releases/download/v0.8.4/GalaxiasFull-0.8.4-x64.exe" id="primary"><svg><use href="#windows"/></svg><span>Скачать для Windows</span></a>
     <a class="button outline" href="demo.html"><svg><use href="#play"/></svg>Открыть демо</a>
   </div>
-  <div class="note" id="availability">Windows 10 и 11 · x64 · 208,87 МБ · Альфа без подписи Windows</div>
+  <div class="note" id="availability">Windows 10 и 11 · x64 · 208,89 МБ · Альфа без подписи Windows</div>
   <div class="hero-demo">
     <div class="preview"><img src="assets/home.jpg" width="1360" height="820" fetchpriority="high" alt="Galaxias с поиском, избранными сайтами и тремя виджетами"></div>
     <div class="looks" role="group" aria-label="Оформление на снимке">
@@ -53,7 +53,11 @@
     <div class="choices">
       <div class="option">
         <button aria-expanded="true" aria-controls="desc-home" data-view="home"><svg><use href="#grid"/></svg>Стартовая страница</button>
-        <div id="desc-home"><p>Выберите поисковик, добавьте до 13 ярлыков и разместите на новой вкладке виджеты, которыми пользуетесь чаще всего.</p></div>
+        <div id="desc-home"><p>Добавляйте ярлыки и виджеты. Когда панель скрыта, логотип остаётся слева от вкладок. Нажмите его, чтобы вернуться на главную.</p></div>
+      </div>
+      <div class="option">
+        <button aria-expanded="false" aria-controls="desc-suggest" data-view="suggest"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>Подсказки при вводе</button>
+        <div id="desc-suggest" hidden><p>Поиск и адресная строка предлагают вкладки, закладки, сайты и прошлые запросы. Нажмите Tab или →, чтобы дописать текст. Стрелки ↑ и ↓ выбирают вариант, Enter открывает его.</p></div>
       </div>
       <div class="option">
         <button aria-expanded="false" aria-controls="desc-connect" data-view="connect"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="11" ry="5" transform="rotate(-35 12 12)"/></svg>Galaxias Connect</button>
@@ -61,7 +65,7 @@
       </div>
       <div class="option">
         <button aria-expanded="false" aria-controls="desc-local-ai" data-view="local-ai"><svg viewBox="0 0 24 24"><path d="m10 4 2.5 7L19 13l-6.5 2L10 22l-2.5-7L1 13l6.5-2ZM19 1v6m-3-3h6"/></svg>Galaxias AI</button>
-        <div id="desc-local-ai" hidden><p>Введите вопрос и нажмите «Спросить ИИ». Ответ появится в боковой панели без входа в аккаунт. При первом использовании предложим скачать модель на компьютер (1,11 ГБ). Затем можно спрашивать без интернета.</p></div>
+        <div id="desc-local-ai" hidden><p>Продолжайте разговор в боковой панели, начинайте новые чаты и возвращайтесь к прошлым. Модель Qwen3 работает на ПК без входа в аккаунт. Для первого запуска скачайте 1,11 ГБ.</p></div>
       </div>
       <div class="option">
         <button aria-expanded="false" aria-controls="desc-widgets" data-view="widgets"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><path d="M14 6.5h7M17.5 3v7"/></svg>Виджеты</button>
@@ -89,7 +93,7 @@
       </div>
       <div class="option">
         <button aria-expanded="false" aria-controls="desc-updates" data-view="updates"><svg viewBox="0 0 24 24"><path d="M4 9a8 8 0 0 1 14-3l2 3m0-6v6h-6m6 6a8 8 0 0 1-14 3l-2-3m0 6v-6h6"/></svg>Обновления</button>
-        <div id="desc-updates" hidden><p>Проверяйте состояние службы и журнал установок в меню обновлений. После перехода на 0.8.3 служба подтверждает приём совместимого пакета и устанавливает его при выходе. Во время видео загрузка ограничена до 256 КБ/с.</p></div>
+        <div id="desc-updates" hidden><p>Проверьте службу и журнал в меню обновлений. В 0.8.3 можно получить 0.8.4 при закрытии браузера. Во время видео загрузка ограничена до 256 КБ/с.</p></div>
       </div>
     </div>
     <button class="screen" aria-label="Увеличить снимок окна браузера" aria-haspopup="dialog">
@@ -102,14 +106,14 @@
  <div class="wrap split">
    <div><div class="system"><svg><use href="#windows"/></svg>Windows 10 и 11 · x64</div>
    <h2>Установка Galaxias</h2>
-   <p id="status" role="status">Уже есть Galaxias? Для перехода на 0.8.3 выберите «Меню» → «Обновления» → «Обновить и перезапустить». Один раз подтвердите замену службы Windows. Можно также <a href="https://github.com/Raiedoff/galaxias/releases/download/v0.8.3/GalaxiasSetup-0.8.3-x64.exe">скачать пакет обновления · 31,94 МБ</a>.</p>
-   <a class="button fill" id="download" href="https://github.com/Raiedoff/galaxias/releases/download/v0.8.3/GalaxiasFull-0.8.3-x64.exe"><svg><use href="#windows"/></svg><span>Скачать .exe · 208,87 МБ</span></a>
-   <p class="detailslink"><a href="https://github.com/Raiedoff/galaxias/releases/tag/v0.8.3">Заметки к выпуску</a> · <a href="https://github.com/Raiedoff/galaxias/issues/new">Сообщить об ошибке</a></p><div id="hash">SHA-256 f40fb3c14d06b3dba7d9d2da1e01fad97702c6bfb1105e46f7e2c7dc635b9aa2</div></div>
+   <p id="status" role="status">Уже на 0.8.3? В разделе «Обновления» включите обе настройки и проверьте службу. Дождитесь готовности 0.8.4 и закройте все окна. Для ручного перехода можно <a href="https://github.com/Raiedoff/galaxias/releases/download/v0.8.4/GalaxiasSetup-0.8.4-x64.exe"><strong>скачать пакет обновления · 31,98 МБ</strong></a>.</p>
+   <a class="button fill" id="download" href="https://github.com/Raiedoff/galaxias/releases/download/v0.8.4/GalaxiasFull-0.8.4-x64.exe"><svg><use href="#windows"/></svg><span>Скачать .exe · 208,89 МБ</span></a>
+   <p class="detailslink"><a href="https://github.com/Raiedoff/galaxias/releases/tag/v0.8.4">Заметки к выпуску</a> · <a href="https://github.com/Raiedoff/galaxias/issues/new">Сообщить об ошибке</a></p><div id="hash">SHA-256 202fd98dad00be294528e858b8c95477cf273442559bda2611f167e676347679</div></div>
    <div class="steps">
      <h3>Как установить браузер</h3>
      <ol>
-       <li>Сохраните нужные страницы в закладках, закройте Galaxias и сделайте копию %APPDATA%\Galaxias. Версии 0.4.0, 0.5.0, 0.6.0, 0.6.1, 0.7.4, 0.7.5, 0.7.6, 0.8.0, 0.8.1 и 0.8.2 можно обновить поверх установленной. Только версию 0.3.0 сначала удалите через параметры Windows.</li>
-       <li>Запустите <strong>GalaxiasFull-0.8.3-x64.exe</strong>. Windows запросит разрешение на установку браузера и службы обновлений в Program Files.</li>
+       <li>Сохраните нужные страницы в закладках, закройте Galaxias и сделайте копию %APPDATA%\Galaxias. Версии 0.4.0, 0.5.0, 0.6.0, 0.6.1, 0.7.4, 0.7.5, 0.7.6, 0.8.0, 0.8.1, 0.8.2 и 0.8.3 можно обновить поверх установленной. Только версию 0.3.0 сначала удалите через параметры Windows.</li>
+       <li>Запустите <strong>GalaxiasFull-0.8.4-x64.exe</strong>. Windows запросит разрешение на установку браузера и службы обновлений в Program Files.</li>
        <li>Откройте Galaxias из меню «Пуск». Настройка браузера по умолчанию останется прежней.</li>
      </ol>
      <p class="warning">Установщик без подписи издателя Windows. Установка службой и откат при сбое первого запуска требуют проверки на Windows. Не отключайте защиту системы. Для банковских операций и важных аккаунтов используйте проверенный браузер.</p>
@@ -119,16 +123,17 @@
 <section id="questions" class="wrap split questions">
   <h2>Частые вопросы</h2>
   <div>
-    <details><summary>Чем отличаются Full и Setup?</summary><p>Full устанавливает браузер на новый компьютер или восстанавливает повреждённую установку. Setup — небольшой пакет для обновления версий 0.5.0, 0.6.0, 0.6.1, 0.7.4, 0.7.5, 0.7.6, 0.8.0 и 0.8.1. При ручном запуске Windows запросит разрешение на изменение файлов в Program Files.</p></details>
+    <details><summary>Чем отличаются Full и Setup?</summary><p>Full устанавливает браузер на новый компьютер или восстанавливает повреждённую установку. Setup — небольшой пакет для обновления версий 0.5.0, 0.6.0, 0.6.1, 0.7.4, 0.7.5, 0.7.6, 0.8.0, 0.8.1, 0.8.2 и 0.8.3. При ручном запуске Windows запросит разрешение на изменение файлов в Program Files.</p></details>
     <details><summary>Как проверяются файлы?</summary><p>Браузер передаёт веб-загрузки установленному антивирусу через интерфейс Windows AMSI. Если проверка не удалась, файл не сохраняется. Большие файлы сканируются частями. Угрозы можно пропустить, особенно в архивах. Не отключайте системную защиту.</p></details>
-    <details><summary>Что видит ИИ?</summary><p>Galaxias AI получает только введённый вопрос. Ответ создаёт Qwen3 1.7B на вашем компьютере. Модель не читает страницы и может ошибаться. Для первого скачивания с Hugging Face (1,11 ГБ) откройте обычную вкладку без Tor и нажмите «Скачать и спросить». Сервис увидит сетевой запрос файла и IP-адрес. Текст вопроса остаётся на устройстве. Модель можно удалить в панели ИИ.</p></details>
+    <details><summary>Откуда берутся подсказки?</summary><p>Во время ввода Galaxias ищет совпадения локально. В приватном режиме используются только встроенные фразы и сайты. Функция отключается в настройках поиска. Для перехода на сайт или отправки запроса нажмите Enter.</p></details>
+    <details><summary>Что видит ИИ?</summary><p>Galaxias AI получает ваш вопрос и до шести последних пар сообщений этого чата с ограничением длины. Модель не читает страницы и может ошибаться. На ПК сохраняется до 16 чатов по 24 пары сообщений, если доступно хранилище ключей Windows. В приватной вкладке сохранять диалог на диск браузер не будет. Для первой загрузки модели нужен доступ к Hugging Face.</p></details>
     <details><summary>Что можно попробовать в демо?</summary><p>Добавьте ярлык, выберите поисковик, тему или включите локальный трек «Орбита». Настройки демо хранятся локально в вашем браузере. Управление памятью и вкладками доступно в приложении для Windows.</p></details>
     <details><summary>Какие вкладки вернутся при запуске?</summary><p>Начиная с 0.6.0 Galaxias сохраняет в профиле адреса обычных вкладок, их порядок, закрепление, выбор и отключение звука. Введённые данные форм и приватные вкладки не восстанавливаются. Отключить функцию и удалить файл сеанса можно в разделе «Настройки» → «При запуске». Перед выходом из 0.5.0 сохраните нужные страницы в закладки.</p></details>
     <details><summary>Как установить расширение, если кнопка магазина серая?</summary><p>В обычной вкладке откройте страницу расширения в Chrome Web Store. Нажмите «Установить в Galaxias» под адресной строкой или вставьте ссылку в менеджере по Ctrl+Shift+E. Браузер проверит подписи и ID пакета. Прочитайте разрешения перед установкой, затем обновите вкладки. Поддерживаются совместимые расширения Manifest V3. Для AdGuard доступен импорт дополнительных правил без интерфейса расширения Chrome.</p></details>
     <details><summary>Как вернуть боковую панель?</summary><p>На сайтах панель сворачивается автоматически. Нажмите стрелку рядом с кнопкой «Назад», чтобы открыть или скрыть панель в текущей вкладке. На стартовой странице она всегда видна.</p></details>
     <details><summary>Будет ли браузер ограничивать расход памяти?</summary><p>Порог в игровом режиме служит ориентиром для выгрузки фоновых вкладок. Память всё ещё может превышать выбранное значение. Перед переходом в игру сохраните данные в открытых формах.</p></details>
     <details><summary>Как отключить антибаннер на одном сайте?</summary><p>Нажмите щит в адресной строке, добавьте сайт в исключения и обновите страницу. На новом профиле блокировка включена сразу. При обновлении ваши настройки сохраняются. Некоторые объявления, например внутри видеопотока, могут остаться.</p></details>
-    <details><summary>Как приходят обновления?</summary><p><strong>При переходе на 0.8.3</strong> сохраните данные форм и выберите «Обновить и перезапустить» в меню обновлений. Подтвердите запрос Windows. Закрытия предыдущей версии недостаточно, поскольку меняется сама служба. При переходе с 0.8.0 или 0.8.1 отключите Connect во всех вкладках и для новых вкладок.</p><p>Galaxias проверяет обновления при запуске и каждые шесть часов. Для следующих совместимых выпусков включите оба переключателя в «Меню» → «Обновления». Служба проверит пакет и применит его при выходе. Браузер останется закрытым. При сбое проверьте журнал в том же меню. Для восстановления службы может потребоваться подтверждение Windows.</p><p>С версии 0.8.2 можно оставить ByeDPI включённым. При просмотре видео обновление получает до 256 КБ/с, при обычной работе до 2 МБ/с. После минуты простоя без видео фоновый лимит снимается. При сбоях видеопотока YouTube браузер делает паузу на 30 секунд. В игровом режиме, активной приватной вкладке, при работе через Tor или WARP загрузка ждёт. Затем она продолжается с последней записанной части.</p></details>
+    <details><summary>Как приходят обновления?</summary><p>Проверка запускается при старте и каждые шесть часов. Для тихой установки с 0.8.3 включите «Проверять и скачивать» и «Устанавливать при выходе». После загрузки закройте браузер. Служба применит пакет и оставит браузер закрытым. Откройте его через обычный ярлык и проверьте журнал в меню обновлений.</p><p>В 0.8.2 и более ранних версиях запустите установку вручную и подтвердите запрос Windows для замены службы. В 0.8.0 и 0.8.1 перед этим отключите Connect. Начиная с 0.8.2 ByeDPI можно оставить включённым.</p></details>
     <details><summary>Какие данные передаются при обновлении?</summary><p>Браузер обращается к GitHub Pages и GitHub Releases через отдельную сессию. История, закладки и cookies вкладок остаются на устройстве. GitHub получает сетевые данные, включая IP-адрес. При работе через ByeDPI используется тот же локальный прокси. Он не скрывает ваш IP. Если включена только подготовка Connect, запросы обновления идут через обычную сеть. Фоновую проверку можно отключить в меню «Обновления».</p></details>
     <details><summary>Как сообщить об ошибке?</summary><p>Опишите проблему и шаги для её повторения в <a href="https://github.com/Raiedoff/galaxias/issues/new">репозитории Galaxias</a>. Укажите версию Windows. Уберите со снимков личную информацию. Ваш отчёт будет виден всем.</p></details>
     <details><summary>Как работает Galaxias Connect?</summary><p>Нажмите Connect рядом с адресной строкой. В режиме «Авто» браузер запускает встроенный ByeDPI. Сайт видит ваш обычный IP. При сбое браузер проверит локальный прокси Cloudflare WARP, если тот уже работает на порту 40000. При отсутствии WARP или неудачной проверке в резерве остаётся Tor. Настраивать прокси вручную не требуется.</p><p>Чтобы использовать только Tor, нажмите правой кнопкой на выключенную кнопку Connect и выберите «Только Tor». Подключённые вкладки и правила сайтов из прошлой версии сохраняют Tor. В «Авто», «Только Tor» и обычных вкладках разные cookie. Возможен повторный вход. Сторонние расширения остаются в обычном профиле, а встроенный антибаннер работает и в Connect.</p><p>На YouTube Smart готовит резерв для видеопотока. Вкладки одного типа подключения меняют маршрут вместе. Проверка WARP обращается к Cloudflare. На www.youtube.com в обычной вкладке через ByeDPI или WARP браузер может измерить время TCP-подключения к сайту с учётом поиска его адреса. Резерв расходует память и трафик. Скорость и доступность зависят от сети. Connect не обеспечивает анонимность.</p></details>
@@ -136,6 +141,6 @@
   </div>
 </section>
 </main>
-<footer class="wrap"><a class="brand" href="#top"><img src="assets/icon.png" width="38" height="38" alt=""><span>Galaxias</span></a><span>0.8.3 · Developed by Raiedoff · <a href="https://github.com/Raiedoff/galaxias/blob/main/NOTICE.md">© Raiedoff</a></span><a href="#top">Наверх</a></footer>
+<footer class="wrap"><a class="brand" href="#top"><img src="assets/icon.png" width="38" height="38" alt=""><span>Galaxias</span></a><span>0.8.4 · Developed by Raiedoff · <a href="https://github.com/Raiedoff/galaxias/blob/main/NOTICE.md">© Raiedoff</a></span><a href="#top">Наверх</a></footer>
 <dialog aria-label="Снимок окна Galaxias"><button aria-label="Закрыть изображение">×</button><img src="assets/home.jpg" alt="Стартовая страница Galaxias"></dialog>
 </body></html>

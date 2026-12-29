@@ -139,8 +139,9 @@ h1{font-size:clamp(5.1rem,8.1vw,8.2rem);width:fit-content;line-height:1.1;letter
 .looks{position:absolute;top:calc(100% + 32px);left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:5px;white-space:nowrap}
 .looks button{padding:7px 12px;display:flex;gap:8px;align-items:center;font-size:.83rem;font-weight:650;border:1px solid transparent;border-radius:22px;color:#cad0ee}
 .looks button:before{content:"";width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,#4e82ff,#fd8bb4);box-shadow:0 0 0 1px #fff3}
-.looks button:nth-child(2):before{background:linear-gradient(140deg,#252e4b,#010311)}
-.looks button:nth-child(3):before{background:linear-gradient(130deg,#6e3bff,#de9ffd)}
+.looks button[data-look=horizon]:before{background:linear-gradient(135deg,#133a6a,#65ffda)}
+.looks button[data-look=plain]:before{background:linear-gradient(140deg,#252e4b,#010311)}
+.looks button[data-look=custom]:before{background:linear-gradient(130deg,#6e3bff,#de9ffd)}
 .looks button[aria-pressed=true],.looks button:hover{background:#20233fdc;color:white;border-color:#a2b1ff40}
 .features{padding-top:70px}
 .tour{margin-top:40px;gap:5%}
@@ -172,3 +173,8 @@ h2{font-size:clamp(2.05rem,3.4vw,3rem)}
  .kicker{font-size:.82rem}summary{font-size:1.03rem}footer{flex-direction:column;align-items:flex-start}
 }
 @media(max-width:360px){.looks button{font-size:.71rem;padding-inline:6px}.mini{font-size:.82rem;padding:6px 11px}.brand{font-size:1.2rem}}
+
+@media(max-width:1180px){.looks button{font-size:.76rem;padding:6px 8px}}
+@media(max-width:500px){.looks{width:100%;justify-content:center;flex-wrap:wrap}.looks button{font-size:.74rem;padding:6px;gap:4px}.looks button:before{width:8px;height:8px}}
+@media(max-width:400px){.looks button:before{display:none}.looks button{padding:5px 4px;font-size:.72rem}}
+@media(max-width:345px){.looks button{font-size:.66rem}}

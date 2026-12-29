@@ -43,7 +43,7 @@ choices.forEach(btn=>btn.addEventListener('click',()=>{
 
 const looks = document.querySelectorAll('[data-look]')
 const heroImage = document.querySelector('.preview img')
-const lookLabels = {home:'Галактика с виджетами фокуса, заметки и календаря',plain:'Тёмная тема с ярлыками',custom:'Пользовательская тема с фиолетовым сиянием'}
+const lookLabels = {horizon:'Горизонт с мятным сиянием над тёмной планетой',home:'Галактика с виджетами фокуса, заметки и календаря',plain:'Тёмная тема с ярлыками',custom:'Пользовательская тема с фиолетовым сиянием'}
 looks.forEach(btn=>btn.addEventListener('click',()=>{
   for(const item of looks)item.setAttribute('aria-pressed',String(item===btn))
   heroImage.src='assets/'+btn.dataset.look+'.jpg'
